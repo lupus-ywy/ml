@@ -1,2 +1,23 @@
-.container{
+.container {
+  display: flex;
+  width: 1226px;
+  margin: 0 auto;
+}
+
+.left-sidebar {
+  width: 234px;
+  height: 614px;
+  background-color: purple;
+}
+
+.right-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 234px);
+  grid-template-rows: repeat(2, 300px);
+  gap: 14px;
+  margin-left: 14px;
+}
+
+.grid-item {
+  background-color: #87ceeb;
 }
