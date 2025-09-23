@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/竞赛/data/task4/testlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/data/task4/trainlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/demo1/data/task4/trainlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码1/第五部分/test.CSV" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码1/第五部分/train.CSV" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码1/第五部分/val.CSV" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码1/第四部分/testlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码1/第四部分/trainlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码2/第四部分/testlabels.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/竞赛/数据与代码2/第四部分/trainlabels.txt" charset="GBK" />
+  </component>
+</project>

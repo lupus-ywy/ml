@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京东安全登录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .jd-logo {
+            display: flex;
+            align-items: center;
+        }
+        .jd-logo img {
+            width: 100px;
+            margin-right: 10px;
+        }
+        .welcome {
+            font-size: 16px;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .left {
+            flex: 3;
+            padding: 20px;
+        }
+        .left img {
+            max-width: 100%;
+        }
+        .right {
+            flex: 1;
+            padding: 20px;
+            border-left: 1px solid #e0e0e0;
+        }
+        .login-title {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .login-tabs {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        .tab {
+            padding: 5px 15px;
+            cursor: pointer;
+            border: 1px solid #e0e0e0;
+            border-bottom: none;
+            border-radius: 3px 3px 0 0;
+            background-color: #f5f5f5;
+        }
+        .tab.active {
+            background-color: #fff;
+            border-bottom: 1px solid #fff;
+        }
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 3px;
+        }
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #e6212a;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .other-login {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .other-login img {
+            width: 24px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        .register {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .register a {
+            color: #e6212a;
+            text-decoration: none;
+        }
+        .nav {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">首页</a>
+        <a href="product.html">产品详情</a>
+        <a href="login.html" class="active">登录</a>
+    </div>
+    <div class="header">
+        <div class="jd-logo">
+            <img src="../images/jd_logo.png" alt="京东">
+            <span class="welcome">欢迎登录</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="left">
+            <img src="../images/chow_sang_sang.jpg" alt="周生生京东超级品牌日">
+        </div>
+        <div class="right">
+            <div class="login-title">京东安全登录</div>
+            <div class="login-tabs">
+                <div class="tab active">密码登录</div>
+                <div class="tab">短信登录</div>
+            </div>
+            <div class="login-form">
+                <input type="text" placeholder="用户名/手机号/邮箱">
+                <input type="password" placeholder="密码">
+                <button>登 录</button>
+            </div>
+            <div class="other-login">
+                <img src="../images/qq.png" alt="QQ登录">
+                <img src="../images/wechat.png" alt="微信登录">
+            </div>
+            <div class="register">
+                <a href="#">立即注册</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京东安全登录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .jd-logo {
+            display: flex;
+            align-items: center;
+        }
+        .jd-logo img {
+            width: 100px;
+            margin-right: 10px;
+        }
+        .welcome {
+            font-size: 16px;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .left {
+            flex: 3;
+            padding: 20px;
+        }
+        .left img {
+            max-width: 100%;
+        }
+        .right {
+            flex: 1;
+            padding: 20px;
+            border-left: 1px solid #e0e0e0;
+        }
+        .login-title {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .login-tabs {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        .tab {
+            padding: 5px 15px;
+            cursor: pointer;
+            border: 1px solid #e0e0e0;
+            border-bottom: none;
+            border-radius: 3px 3px 0 0;
+            background-color: #f5f5f5;
+        }
+        .tab.active {
+            background-color: #fff;
+            border-bottom: 1px solid #fff;
+        }
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 3px;
+        }
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #e6212a;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .other-login {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .other-login img {
+            width: 24px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        .register {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .register a {
+            color: #e6212a;
+            text-decoration: none;
+        }
+        .nav {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">首页</a>
+        <a href="product.html">产品详情</a>
+        <a href="login.html" class="active">登录</a>
+    </div>
+    <div class="header">
+        <div class="jd-logo">
+            <img src="../images/jd_logo.png" alt="京东">
+            <span class="welcome">欢迎登录</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="left">
+            <img src="../images/chow_sang_sang.jpg" alt="周生生京东超级品牌日">
+        </div>
+        <div class="right">
+            <div class="login-title">京东安全登录</div>
+            <div class="login-tabs">
+                <div class="tab active">密码登录</div>
+                <div class="tab">短信登录</div>
+            </div>
+            <div class="login-form">
+                <input type="text" placeholder="用户名/手机号/邮箱">
+                <input type="password" placeholder="密码">
+                <button>登 录</button>
+            </div>
+            <div class="other-login">
+                <img src="../images/qq.png" alt="QQ登录">
+                <img src="../images/wechat.png" alt="微信登录">
+            </div>
+            <div class="register">
+                <a href="#">立即注册</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京东安全登录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .jd-logo {
+            display: flex;
+            align-items: center;
+        }
+        .jd-logo img {
+            width: 100px;
+            margin-right: 10px;
+        }
+        .welcome {
+            font-size: 16px;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .left {
+            flex: 3;
+            padding: 20px;
+        }
+        .left img {
+            max-width: 100%;
+        }
+        .right {
+            flex: 1;
+            padding: 20px;
+            border-left: 1px solid #e0e0e0;
+        }
+        .login-title {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .login-tabs {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        .tab {
+            padding: 5px 15px;
+            cursor: pointer;
+            border: 1px solid #e0e0e0;
+            border-bottom: none;
+            border-radius: 3px 3px 0 0;
+            background-color: #f5f5f5;
+        }
+        .tab.active {
+            background-color: #fff;
+            border-bottom: 1px solid #fff;
+        }
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 3px;
+        }
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #e6212a;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .other-login {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .other-login img {
+            width: 24px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        .register {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .register a {
+            color: #e6212a;
+            text-decoration: none;
+        }
+        .nav {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">首页</a>
+        <a href="product.html">产品详情</a>
+        <a href="login.html" class="active">登录</a>
+    </div>
+    <div class="header">
+        <div class="jd-logo">
+            <img src="../html+css素材/html+css素材/jd_logo.png" alt="京东">
+            <span class="welcome">欢迎登录</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="left">
+            <img src="../html+css素材/html+css素材/chow_sang_sang.jpg" alt="周生生京东超级品牌日">
+        </div>
+        <div class="right">
+            <div class="login-title">京东安全登录</div>
+            <div class="login-tabs">
+                <div class="tab active">密码登录</div>
+                <div class="tab">短信登录</div>
+            </div>
+            <div class="login-form">
+                <input type="text" placeholder="用户名/手机号/邮箱">
+                <input type="password" placeholder="密码">
+                <button>登 录</button>
+            </div>
+            <div class="other-login">
+                <img src="../images/qq.png" alt="QQ登录">
+                <img src="../images/wechat.png" alt="微信登录">
+            </div>
+            <div class="register">
+                <a href="#">立即注册</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

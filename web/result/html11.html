@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a2 奶粉展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            display: flex;
+            width: 1000px;
+            margin: 50px auto;
+            border: 2px solid #bcead5;
+            border-radius: 5px;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .left {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .left img {
+            max-width: 300px;
+            height: auto;
+            border-radius: 5px;
+        }
+        .right {
+            flex: 1;
+            padding-left: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .new-arrival {
+            background-color: #333;
+            color: #fff;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .desc {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .price-img {
+            margin-bottom: 15px;
+        }
+        .price-img img {
+            max-width: 200px;
+            height: auto;
+        }
+        .detail-btn {
+            margin-bottom: 15px;
+        }
+        .detail-btn img {
+            max-width: 100px;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .detail-btn img:hover {
+            transform: scale(1.05);
+        }
+        .buyers {
+            color: #666;
+            font-size: 14px;
+        }
+        .countdown {
+            font-size: 14px;
+            color: #999;
+            margin-top: 5px;
+        }
+        .nav {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">首页</a>
+        <a href="product.html" class="active">产品详情</a>
+        <a href="login.html">登录</a>
+    </div>
+    <div class="container">
+        <div class="left">
+            <img src="../pictures/nf.jpg" alt="a2 奶粉">
+        </div>
+        <div class="right">
+            <div class="new-arrival">距离结束还剩00:18:24:25</div>
+            <p class="desc">【官方授权】保税仓急速发货 澳洲A2婴幼儿配方牛奶粉3段900g, A2婴幼儿配方牛奶粉3段900g/罐，保护宝宝幼嫩的肠胃，帮助宝宝健康茁壮成长。添加DHA，帮助宝宝大脑和视觉发育；粉质细腻易溶解，口味好，宝宝爱喝。</p>
+            <div class="price-img">
+                <img src="../pictures/price.jpg" alt="价格">
+            </div>
+            <div class="detail-btn">
+                <a href="#"><img src="../pictures/price-log.jpg" alt="查看详情"></a>
+            </div>
+            <div class="buyers">已有12,345人购买</div>
+            <div class="countdown">活动倒计时：23小时45分钟</div>
+        </div>
+    </div>
+</body>
+</html>

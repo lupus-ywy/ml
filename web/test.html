@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>商品信息</title>
+</head>
+<body>
+    <h2>商品信息</h2>
+    <div id="goodsInfo"></div>
+
+    <script>
+        const goods = {
+            name: "小米10青春版",
+            num: "100012800567",
+            weight: "9.55kg",
+            address: "中国大陆"
+        };
+        const infoDiv = document.getElementById('goodsInfo');
+        infoDiv.innerHTML = `
+            <p>商品名称：${goods.name}</p>
+            <p>商品编号：${goods.num}</p>
+            <p>商品毛重：${goods.weight}</p>
+            <p>商品产地：${goods.address}</p>
+        `;
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京东企业购 - 企业注册</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            display: flex;
+            width: 1000px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .welcome-section {
+            flex: 1;
+            background: linear-gradient(135deg, #e1251b 0%, #c01a25 100%);
+            color: white;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .welcome-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .welcome-text {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .register-section {
+            flex: 1;
+            padding: 40px;
+            border-left: 1px solid white;
+        }
+        .register-title {
+            font-size: 22px;
+            color: #e1251b;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #333;
+        }
+        .phone-prefix {
+            display: flex;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .prefix {
+            padding: 10px 15px;
+            background: #f5f5f5;
+            border-right: 1px solid #ddd;
+            color: #666;
+        }
+        input[type="text"],
+        input[type="password"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            outline: none;
+            transition: border 0.3s;
+        }
+        input:focus {
+            border-color: #e1251b;
+        }
+        .verification-code {
+            display: flex;
+            gap: 10px;
+        }
+        .verification-code input {
+            flex: 1;
+        }
+        .get-code-btn {
+            padding: 10px 15px;
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            color: #666;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .get-code-btn:hover {
+            background: #e8e8e8;
+        }
+        .agree-terms {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 14px;
+            color: #666;
+        }
+        .agree-terms input {
+            margin-right: 8px;
+        }
+        .terms-link {
+            color: #e1251b;
+            text-decoration: none;
+        }
+        .terms-link:hover {
+            text-decoration: underline;
+        }
+        .register-btn {
+            width: 100%;
+            padding: 12px;
+            background: #e1251b;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .register-btn:hover {
+            background: #c01a25;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <img src="./pictures/logo-201305-b.png" alt="京东logo">
+                <img src="./pictures/l-icon.png" alt="欢迎登陆">
+            </div>
+        </div>
+        <div class="register-section">
+            <h2 class="register-title">企业注册</h2>
+
+            <div class="form-group">
+                <label for="phone">手机号码：</label>
+                <div class="phone-prefix">
+                    <div class="prefix">中国+86</div>
+                    <input type="tel" id="phone" placeholder="请输入常用手机号">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="verification-code">验证码：</label>
+                <div class="verification-code">
+                    <input type="text" id="verification-code" placeholder="请输入验证码">
+                    <button class="get-code-btn">获取验证码</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="username">账号名：</label>
+                <input type="text" id="username" placeholder="请输入账号名">
+            </div>
+
+            <div class="form-group">
+                <label for="password">设置密码：</label>
+                <input type="password" id="password" placeholder="请输入密码">
+            </div>
+
+            <div class="agree-terms">
+                <input type="checkbox" id="agree">
+                <label for="agree">已阅读并同意</label>
+                <a href=" " class="terms-link">《京东企业用户注册协议》</a >
+                <a href="#" class="terms-link">《京东企业用户隐私政策》</a >
+            </div>
+
+            <button class="register-btn">立即注册</button>
+        </div>
+    </div>
+</body>
+</html>
